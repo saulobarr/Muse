@@ -39,3 +39,10 @@ gradle assembleDebug
 
 ## Estado
 Versão 1.0. Código completo, mas ainda não testado num telemóvel real — se algo falhar na instalação/exportação, manda o erro que corrijo.
+
+## Compilar o APK no GitHub (1 passo manual)
+A integração não tem permissão para criar ficheiros em `.github/workflows/`.
+1. No repositório: **Actions** → **New workflow** → **set up a workflow yourself**
+2. Apaga o conteúdo, cola o conteúdo do ficheiro `workflow-build-apk.yml` deste repo
+3. **Commit changes** → a compilação arranca sozinha
+4. **Actions** → corrida **Build APK** → descarrega o artefacto `saulo-songs-visualizer-apk` → instala `app-debug.apk`
